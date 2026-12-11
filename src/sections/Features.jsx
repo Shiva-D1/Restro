@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Animated from '../components/Animated'
 import { featuresData } from '../data/data'
 import { ChefHat, Heart, Leaf } from 'lucide-react'

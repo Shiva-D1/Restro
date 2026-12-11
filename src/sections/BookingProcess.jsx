@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Animated from '../components/Animated'
 import { bookingSteps, bookingTestimonial } from '../data/data'
 import { Star } from 'lucide-react'

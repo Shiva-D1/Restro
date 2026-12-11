@@ -1,5 +1,4 @@
-import { section } from 'motion/react-client'
-import React from 'react'
+
 import Animated from '../components/Animated'
 import { Star } from 'lucide-react'
 
